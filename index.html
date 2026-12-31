@@ -92,6 +92,37 @@
       <a class="hotline-pill" href="tel:+639065109373">PANELCO III Tayug: 0906-510-9373</a>
     </div>
   </div>
+
+  <!-- Site Header Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="#top" aria-label="BetterTayug Home">
+        <img src="/assets/images/logo/bettertayug-logo.svg" alt="BetterTayug — Tayug, Pangasinan Civic Portal" width="190" height="44" />
+      </a>
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#municipal-services-gateway" data-i18n="nav.services">Services</a>
+        <a href="#transparency" data-i18n="nav.transparency">Transparency</a>
+        <a href="#explore-by-barangay" data-i18n="nav.barangays">Barangays</a>
+        <a href="#gis-directory" data-i18n="nav.gis">GIS Map</a>
+        <a href="#leadership" data-i18n="nav.leadership">Leadership</a>
+        <a href="#emergency-hotlines-directory" data-i18n="nav.hotlines">Hotlines</a>
+      </nav>
+      <div class="header-actions">
+        <button id="open-search-btn" class="search-trigger" type="button" aria-label="Search BetterTayug">
+          <span>Search</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="fil" aria-pressed="false">FIL</button>
+          <button class="lang-btn" type="button" data-lang="ilo" aria-pressed="false">ILO</button>
+        </div>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Toggle Navigation Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
   <main id="main-content">
     <section class="section">
       <div class="container">
@@ -100,6 +131,21 @@
       </div>
     </section>
   </main>
+
+  <!-- Global Search Modal (Ctrl+K) -->
+  <div id="global-search-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="global-search-title" hidden>
+    <div class="modal-dialog">
+      <div style="display:flex;align-items:center;gap:0.5rem;padding:0.85rem 1rem;border-bottom:1px solid var(--bt-border);">
+        <label id="global-search-title" for="global-search-input" class="skip-link">Search Tayug Portal</label>
+        <input id="global-search-input" type="search" placeholder="Search 21 barangays, officials, services, schools, or hotlines…" style="flex:1;border:0;outline:none;font-size:0.98rem;" />
+        <button id="close-search-btn" type="button" class="btn btn-outline" style="padding:0.3rem 0.65rem;font-size:0.8rem;">ESC</button>
+      </div>
+      <div id="global-search-results" class="search-results-list" aria-live="polite"></div>
+    </div>
+  </div>
+
   <script defer src="/assets/js/advisory-banner.js"></script>
+  <script defer src="/assets/js/global-search.js"></script>
+  <script defer src="/assets/js/translations.js"></script>
 </body>
 </html>
