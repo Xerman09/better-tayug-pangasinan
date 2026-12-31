@@ -123,6 +123,20 @@
     </div>
   </header>
 
+  <!-- Real-Time Info Bar -->
+  <div class="info-bar" aria-label="Tayug Live Weather, Time, and Exchange Rates">
+    <div class="info-bar-inner">
+      <div class="info-bar-group">
+        <span class="info-item"><strong>Tayug, Pangasinan</strong> (ZIP 2445)</span>
+        <span class="info-item">Weather: <strong id="info-weather-temp" class="tabular-nums">--°C</strong> <span id="info-weather-cond">Loading…</span></span>
+      </div>
+      <div class="info-bar-group">
+        <span class="info-item">FX: <strong id="info-fx-rates" class="tabular-nums">Loading…</strong></span>
+        <span class="info-item tabular-nums" id="info-pht-clock">PHT</span>
+      </div>
+    </div>
+  </div>
+
   <main id="main-content">
     <section class="section">
       <div class="container">
@@ -147,5 +161,6 @@
   <script defer src="/assets/js/advisory-banner.js"></script>
   <script defer src="/assets/js/global-search.js"></script>
   <script defer src="/assets/js/translations.js"></script>
+  <script defer src="/assets/js/info-bar.js"></script>
 </body>
 </html>
