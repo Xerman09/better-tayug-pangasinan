@@ -703,6 +703,34 @@
         </div>
       </div>
     </section>
+
+    <!-- Local News Feed & Official Updates (#news) -->
+    <section id="news" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Sanitized RSS Feed · Official Public Advisories</span>
+          <h2 class="section-title" data-i18n="news.title">Local News &amp; Official Updates</h2>
+          <p class="section-subtitle">
+            Automated, hygiene-filtered Tayug news headlines alongside official Pangasinan Provincial Government issuances and ordinances.
+          </p>
+        </div>
+
+        <div id="tayug-news-list" class="grid-3" aria-live="polite">
+          <p style="color:var(--bt-muted);">Loading Tayug news headlines…</p>
+        </div>
+
+        <div class="civic-card" style="margin-top:1.25rem;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+          <div>
+            <h3 style="margin:0 0 0.25rem;">Official Provincial &amp; Legislative Channels</h3>
+            <p style="margin:0;">Follow verified Sangguniang Panlalawigan review resolutions, Tayug municipal ordinances, and Agno River / PAGASA weather bulletins.</p>
+          </div>
+          <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+            <a class="btn btn-navy" href="https://www.pangasinan.gov.ph/issuances/" target="_blank" rel="noopener noreferrer">Pangasinan SP Issuances ↗</a>
+            <a class="btn btn-outline" href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">DOST-PAGASA Advisories ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Global Search Modal (Ctrl+K) -->
@@ -726,5 +754,6 @@
   <script defer src="/assets/js/barangay-explorer.js"></script>
   <script defer src="/assets/js/gis-explorer.js"></script>
   <script defer src="/assets/js/weather-map.js"></script>
+  <script defer src="/assets/js/news-feed.js"></script>
 </body>
 </html>

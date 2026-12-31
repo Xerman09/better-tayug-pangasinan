@@ -1,0 +1,44 @@
+{
+  "source": "Google News RSS (Tayug, Pangasinan)",
+  "userAgent": "BetterTayugNewsBot/1.0 (+https://bettertayug.org)",
+  "syncedAt": "2026-12-31T17:25:18.333Z",
+  "count": 6,
+  "headlines": [
+    {
+      "title": "Pangasinan SP Recognizes Tayug Pride, National Topnotcher in September 2026 Social Workers Licensure Examination",
+      "source": "The Official Website of the Province of Pangasinan",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcHpxLVRuRElCMzgzYkFmX2UtR0NBbUh3eFBOMFBaQU5FcGFGb1FkcmlNR1VZQnJadHBGNGxfTFJDNVhaT2JTX2tPd3RyTzY3ZlQ3QnZfeF9YQ2dmdjEwdUl6alN3N1BCaUJteWFfNWJxeWRtN2Zla1BmemtYaXdWNHpjRGdONWFqVVZPQVItT2NFbFNySlZIajZaY2FleWJyUkxfR2JqQ2JqSEFuQXpPRjJiVzFBVWxrb1NEbUowQ0VqRVFucHpqLWRiZFdWVHp2SGRyNzlLUDJvQQ?oc=5",
+      "publishedAt": "2026-10-19T07:00:00.000Z"
+    },
+    {
+      "title": "Pangasinan police arrest top 7 provincial most wanted in Tayug",
+      "source": "Daily Tribune",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXBnNXhvRzM5Mmsyck8zZEJvUTJmaWJKZVZIYzJ1eVo0Qk9iOG5iVm5iSUN4YVZVY2NJbW5EOGtBdWdzMHNUUU1yMUVGYXFVWkZTQ19tcDZfdVh2ZVJsdVptZEJVYUlpSFJDTHVKZGUwNE90OEdXWUdYeFZxUVJIR21kZUVOeklMR1dsQ0tnWV9ldVNzUEZyODI0MTM?oc=5",
+      "publishedAt": "2026-11-18T08:00:00.000Z"
+    },
+    {
+      "title": "Residents living near Ambayaoan River urged to evacuate by Tayug, Pangasinan government",
+      "source": "GMA Network",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdGhfRkpQUWowb2NUNV9RclRMb3JadHh2SktPcmVxbFlrYm1WZmZiS2w1M2ZCUkNhSFhVUkR1cWtveWkyeEVCTUZqMjd2S0Rwam0zdFg4RFBveDlKOS1jVFZhVV9OcEJjeWpKdm43b0J6RDdRVTFpaWQ0SFNld0Z5RnFUQS15aGctWFhtYWRqUTIwZ0NUVVRKTVFxdGdCSGZUdm5GeHVPZEg2a2RmZGkxYXozRzYwTFZlZldyNU5VU0Y4blFEa1RBb082RGl6MC1JTGZSazNTcVFrbFVQZDROSWxJSmVueXPSAewBQVVfeXFMTzcyM0x0UEw3V3VmdHg1akszbHMyT2hBQ2JJUmF2c0JkaU1fMVVsaC1CVENLMG9NZExuVVd2cXJFak9FNW8yYWtGUXIwbUVsTmIyMDhjZWZZLUxqaU1sWC1PVnVVazctTnpiVVlhM3pwc3R6MHJNVGxEYzFDamJhb2pvYmpOX1M3dmpfVG5Zd0JwWFNYdVdRbWVkODUycUhKa3h6ZXk2emRtTjlMeWItYnpRSkJ6QTdwdlhMdjRqQ0UyOEpsZW1uWkY0S0VBNzhiYU9xQUJpOEpiRDRiRzVDYUVUQzFUYllxYkhvU1U?oc=5",
+      "publishedAt": "2026-08-31T07:00:00.000Z"
+    },
+    {
+      "title": "Two HVTs arrested, P430K worth of drugs seized in Tayug sting",
+      "source": "Daily Tribune",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd0tPZnNmUnhKeXN4M0d0MXdfcWhYN1QzUzFKdWUxUGpBbk5iamZHUEt5Y0lZeVVzMzVDcDYtV1FmZkVhQXIzbXFEMHlYNUliaTBzNGFuWk85YkpvYWxKVU44T3QwSUwzVWFHT2V3dGI2ZWFGT3o3akVSUmFfOFlxc045aUZjOTBmX2NrMV9xdzZNXzBIaElYR1dB?oc=5",
+      "publishedAt": "2026-10-06T07:00:00.000Z"
+    },
+    {
+      "title": "DSWD DROMIC on the Tornado Incident in Tayug, Pangasinan, 05 November 2021, 6PM",
+      "source": "ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVmdYLXp5UThIMHhNTEFCMjFIRGlQclFfa25hWVJmUml2SVJQdFdGVm5tZUxWcG9XM0pHNWFqbnYwTjlHRFpWRnYwSmFJeGpxQkwwSTMxS2pmUGhnUThvSGg4Z2lXZWFmemlUVVhnNDZEMENUb1pSaGFZMk93SEI2bDV0YXF0VVI0ODNENzdoREpMbjJlZWZlb1hmdThsakk4Yk4zRldZVUY1bzA?oc=5",
+      "publishedAt": "2021-11-06T07:00:00.000Z"
+    },
+    {
+      "title": "Tayug, Pangasinan, Philippines Weather Forecast",
+      "source": "AccuWeather",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBESnpSS0RDcHE5b25ZRWU0S2tjTzV3NDc2Yjl3SnpVc0QxdTF6Rl9ESWY4R1djT2pmVXVVX21mbGg2UVo5VW1NM3lsZzVTbUpkcHlQWmVvdnRTV3ZEZHVCM0xxci0yazZMSkk1WDV2dDBsMnJiU1FPWmJ3?oc=5",
+      "publishedAt": "2017-03-04T15:33:21.000Z"
+    }
+  ]
+}
