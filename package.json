@@ -1,0 +1,25 @@
+{
+  "name": "bettertayug",
+  "version": "1.0.0",
+  "description": "BetterTayug — Volunteer-run open civic portal for the Municipality of Tayug, Pangasinan (Ilocos Region, Philippines).",
+  "homepage": "https://bettertayug.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Xerman09/better-tayug-pangasinan.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "verify": "node scripts/verify-pr-gate.js",
+    "gen-logo": "node scripts/generate_tayug_logo.js",
+    "sync-news": "node scripts/sync-tayug-news.js",
+    "sync-seo": "node scripts/sync-seo-domain.js https://bettertayug.org"
+  },
+  "keywords": [
+    "tayug",
+    "pangasinan",
+    "bettergov",
+    "civic-tech",
+    "open-data",
+    "philippines"
+  ]
+}
