@@ -325,6 +325,106 @@
         </div>
       </div>
     </section>
+
+    <!-- Transparency Dashboard: Budget, Contracts, DPWH & COA -->
+    <section id="transparency" class="section section-alt transparency-dashboard-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Open Public Finance · BLGF · COA · DPWH</span>
+          <h2 class="section-title" data-i18n="transparency.title">Transparency Dashboard: Budget, DPWH &amp; COA</h2>
+          <p class="section-subtitle">
+            Verified fiscal records for the Municipality of Tayug, Metro Tayug Water District, and 21 component barangays.
+          </p>
+        </div>
+
+        <!-- KPI Summary Strip -->
+        <div class="kpi-strip" aria-label="Tayug Verified Fiscal KPIs">
+          <div class="kpi-box">
+            <div class="kpi-val tabular-nums">₱288.29M</div>
+            <div class="kpi-lbl">CY 2026 Annual Budget &amp; AIP</div>
+            <div class="kpi-sub">₱288,289,162.00 · Pangasinan SP Res. No. 586-2026</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-val tabular-nums">₱227.3M</div>
+            <div class="kpi-lbl">CY 2024 Annual Revenue</div>
+            <div class="kpi-sub">COA CY 2024 AFR (Expenses: ₱195.5M · Surplus: ₱31.3M)</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-val tabular-nums">₱521.6M</div>
+            <div class="kpi-lbl">CY 2024 Total Assets</div>
+            <div class="kpi-sub">Liabilities: ₱81.41M · Net Equity: ₱440.2M</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-val tabular-nums">23 Entities</div>
+            <div class="kpi-lbl">Tracked Public Entities</div>
+            <div class="kpi-sub">LGU Tayug · Metro Tayug Water District · 21 Barangays</div>
+          </div>
+        </div>
+
+        <!-- Dashboard Tabs -->
+        <div class="tab-bar" role="tablist" aria-label="Transparency Views">
+          <button class="tab-btn transparency-tab-btn active" type="button" role="tab" aria-selected="true" data-tab="tab-budget">CY 2026 Budget &amp; Procurement</button>
+          <button class="tab-btn transparency-tab-btn" type="button" role="tab" aria-selected="false" data-tab="tab-dpwh">DPWH Pangasinan 3rd DEO Map</button>
+          <button class="tab-btn transparency-tab-btn" type="button" role="tab" aria-selected="false" data-tab="tab-coa">COA Annual Audit Reports</button>
+        </div>
+
+        <!-- Tab 1: Budget & PhilGEPS -->
+        <div id="tab-budget" class="tab-panel transparency-tab-panel" role="tabpanel">
+          <div class="grid-2">
+            <article class="civic-card">
+              <h3>CY 2026 Approved Annual Budget Breakdown</h3>
+              <p>Approved via Appropriation Ordinance No. 2025-001 (Nov. 17, 2025), SB Res. No. 2025-050, and Pangasinan Sangguniang Panlalawigan Res. No. <strong>586-2026</strong> (May 11, 2026):</p>
+              <ul style="margin:0.35rem 0 0;padding-left:1.2rem;font-size:0.9rem;color:var(--bt-text);" class="tabular-nums">
+                <li><strong>Total Annual Budget &amp; AIP:</strong> ₱288,289,162.00</li>
+                <li><strong>National Tax Allotment (NTA):</strong> ₱224,399,162.00</li>
+                <li><strong>20% Local Development Fund:</strong> ₱44,879,832.40</li>
+                <li><strong>5% LDRRMF (Disaster Fund):</strong> ₱14,414,458.10 (70% Mitigation ₱10,090,120.67 / 30% QRF ₱4,324,337.43)</li>
+              </ul>
+            </article>
+
+            <article class="civic-card">
+              <h3>Official Procurement &amp; Legislative Portals</h3>
+              <p>Verify public biddings, notices of award, and Sangguniang Panlalawigan review resolutions directly from primary government portals:</p>
+              <div style="display:flex;flex-wrap:wrap;gap:0.6rem;margin-top:0.5rem;">
+                <a class="btn btn-navy" href="https://notices.philgeps.gov.ph/" target="_blank" rel="noopener noreferrer">PhilGEPS Notices ↗</a>
+                <a class="btn btn-outline" href="https://www.pangasinan.gov.ph/issuances/" target="_blank" rel="noopener noreferrer">Pangasinan SP Resolutions ↗</a>
+                <a class="btn btn-outline" href="https://blgf.gov.ph/" target="_blank" rel="noopener noreferrer">DOF BLGF eSRE ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 2: DPWH 2-Pane Leaflet Map (Guardrail G1) -->
+        <div id="tab-dpwh" class="tab-panel transparency-tab-panel" role="tabpanel" hidden>
+          <div class="two-pane-map">
+            <div style="display:flex;flex-direction:column;gap:0.85rem;">
+              <div id="dpwh-contract-list"></div>
+              <p style="margin:0;font-size:0.8rem;color:var(--bt-muted);">
+                <strong>Strict Verification Notice (Guardrail G1):</strong> Only real DPWH Pangasinan 3rd DEO Contract IDs explicitly naming Tayug, Pangasinan and its exact barangays are plotted. Browse live tenders on <a href="https://www.dpwh.gov.ph/dpwh/business/procurement/cw/advertisement" target="_blank" rel="noopener noreferrer">dpwh.gov.ph ↗</a>.
+              </p>
+            </div>
+            <div id="dpwh-leaflet-map" class="leaflet-map-box" aria-label="DPWH Verified Tayug Infrastructure Map"></div>
+          </div>
+        </div>
+
+        <!-- Tab 3: COA Reports Accordion -->
+        <div id="tab-coa" class="tab-panel transparency-tab-panel" role="tabpanel" hidden>
+          <div class="grid-2">
+            <details class="civic-card" open>
+              <summary style="font-weight:700;cursor:pointer;font-family:var(--bt-display);">Municipality of Tayug — COA Annual Audit Reports (AAR)</summary>
+              <p style="margin-top:0.65rem;">Official Commission on Audit Region I → Pangasinan → Municipalities → Tayug audit reports and audited financial statements.</p>
+              <p style="margin-top:0.4rem;"><a class="btn btn-outline" href="https://www.coa.gov.ph/reports/annual-audit-reports/aar-local-government-units/" target="_blank" rel="noopener noreferrer">Open COA LGU Audit Portal ↗</a></p>
+            </details>
+
+            <details class="civic-card" open>
+              <summary style="font-weight:700;cursor:pointer;font-family:var(--bt-display);">Metro Tayug Water District — COA Audit Reports</summary>
+              <p style="margin-top:0.65rem;">Commission on Audit reports and executive summaries for Metro Tayug Water District (Bonifacio St., Barangay B (Pob.), Tayug).</p>
+              <p style="margin-top:0.4rem;"><a class="btn btn-outline" href="https://www.coa.gov.ph/reports/annual-audit-reports/aar-water-districts/" target="_blank" rel="noopener noreferrer">Open COA Water Districts Portal ↗</a></p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Global Search Modal (Ctrl+K) -->
@@ -339,9 +439,11 @@
     </div>
   </div>
 
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script defer src="/assets/js/advisory-banner.js"></script>
   <script defer src="/assets/js/global-search.js"></script>
   <script defer src="/assets/js/translations.js"></script>
   <script defer src="/assets/js/info-bar.js"></script>
+  <script defer src="/assets/js/transparency-dashboard.js"></script>
 </body>
 </html>
