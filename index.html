@@ -138,10 +138,25 @@
   </div>
 
   <main id="main-content">
-    <section class="section">
-      <div class="container">
-        <h1>BetterTayug — Tayug, Pangasinan Civic Portal</h1>
-        <p>Initializing civic portal modules…</p>
+    <!-- Municipal Hero Banner -->
+    <section id="top" class="home-hero-v2">
+      <div class="hero-landmark-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="hero-pill" data-i18n="hero.pill">1st-Class Municipality · Eastern Pangasinan · ZIP 2445</span>
+        <h1 data-i18n="hero.title">Welcome to Tayug, Pangasinan</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          Eastern Pangasinan’s historic commercial hub near the Caraballo foothills and home of the Tayug Sunflower Eco-Park.
+          Access verified public services, 21-barangay data, COA/DPWH transparency, and 24/7 emergency hotlines.
+        </p>
+        <form id="hero-search-form" class="hero-search-form" role="search" aria-label="Quick Service and Barangay Search">
+          <label for="hero-search-input" class="skip-link">Search services, barangays, officials, or hotlines</label>
+          <input id="hero-search-input" type="search" placeholder="Search barangays (e.g. Trenchera, C. Lichauco), permits, officials, or hotlines…" />
+          <button type="submit" class="btn btn-navy">Search</button>
+        </form>
+        <div class="hero-cta-row">
+          <a href="#municipal-services-gateway" class="btn btn-primary" data-i18n="hero.ctaServices">Explore Citizen Services</a>
+          <a href="#transparency" class="btn btn-outline-light" data-i18n="hero.ctaTransparency">View Budget &amp; DPWH Projects</a>
+        </div>
       </div>
     </section>
   </main>
