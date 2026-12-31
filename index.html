@@ -475,6 +475,27 @@
         </div>
       </div>
     </section>
+
+    <!-- Municipal Geospatial Directory (#gis-directory) -->
+    <section id="gis-directory" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Verified OSM Coordinates · 0 Out-of-Bounds POIs</span>
+          <h2 class="section-title" data-i18n="gis.title">Municipal Geospatial Directory (GIS)</h2>
+          <p class="section-subtitle">
+            Filter verified government offices, emergency stations, hospitals, DepEd schools, landmarks, and all 21 barangay halls across Tayug, Pangasinan.
+          </p>
+        </div>
+
+        <div id="gis-category-filters" class="tab-bar" role="group" aria-label="GIS POI Category Filters"></div>
+        <p id="gis-poi-count" style="margin:0 0 0.85rem;font-size:0.84rem;font-weight:700;color:var(--bt-navy);" class="tabular-nums">40 verified locations</p>
+
+        <div class="two-pane-map">
+          <div id="gis-poi-list" style="display:flex;flex-direction:column;gap:0.55rem;max-height:420px;overflow-y:auto;padding-right:0.25rem;"></div>
+          <div id="gis-leaflet-map" class="leaflet-map-box" style="min-height:420px;" aria-label="Tayug Municipal GIS Map"></div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Global Search Modal (Ctrl+K) -->
@@ -496,5 +517,6 @@
   <script defer src="/assets/js/info-bar.js"></script>
   <script defer src="/assets/js/transparency-dashboard.js"></script>
   <script defer src="/assets/js/barangay-explorer.js"></script>
+  <script defer src="/assets/js/gis-explorer.js"></script>
 </body>
 </html>
