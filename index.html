@@ -425,6 +425,56 @@
         </div>
       </div>
     </section>
+
+    <!-- Explore by Barangay (21 Official Barangays) -->
+    <section id="explore-by-barangay" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">OSM Relation 13156639 · PSA 2024 &amp; COMELEC 2025</span>
+          <h2 class="section-title" data-i18n="barangays.title">Explore Tayug by Barangay (21 Barangays)</h2>
+          <p class="section-subtitle">
+            Click any Voronoi-clipped barangay polygon or select a barangay below to inspect verified PSA 2024 POPCEN, PSA 2020 CPH, and COMELEC May 12, 2025 voter counts (Municipal totals: 45,476 · 45,241 · 31,945).
+          </p>
+        </div>
+
+        <div class="barangay-explorer-grid">
+          <div id="barangay-svg-container" class="barangay-svg-wrap" aria-label="Tayug 21-Barangay Interactive SVG Map">
+            <p style="color:var(--bt-muted);text-align:center;padding:2rem 0;">Loading 21-barangay SVG map…</p>
+          </div>
+
+          <aside class="civic-card" aria-live="polite">
+            <label for="brgy-quick-select" style="font-size:0.8rem;font-weight:700;color:var(--bt-muted);">Quick Select Barangay</label>
+            <select id="brgy-quick-select" style="padding:0.55rem 0.75rem;border:1px solid var(--bt-border);border-radius:8px;font-size:0.95rem;font-weight:600;background:#fff;"></select>
+
+            <h3 id="brgy-detail-name" style="font-size:1.35rem;margin-top:0.5rem;">Barangay D (Pob.)</h3>
+            <p id="brgy-detail-meta">PSGC 0105543017 · Urban Barangay · ZIP 2445</p>
+
+            <div class="grid-2" style="margin-top:0.5rem;">
+              <div class="kpi-box">
+                <div id="brgy-detail-pop24" class="kpi-val tabular-nums">1,118</div>
+                <div class="kpi-lbl">PSA 2024 Population</div>
+              </div>
+              <div class="kpi-box">
+                <div id="brgy-detail-pop20" class="kpi-val tabular-nums">1,477</div>
+                <div class="kpi-lbl">PSA 2020 Population</div>
+              </div>
+              <div class="kpi-box">
+                <div id="brgy-detail-voters" class="kpi-val tabular-nums">1,097</div>
+                <div class="kpi-lbl">COMELEC 2025 Voters</div>
+              </div>
+              <div class="kpi-box">
+                <div id="brgy-detail-area" class="kpi-val tabular-nums">0.35 km²</div>
+                <div class="kpi-lbl">Approx. Land Area</div>
+              </div>
+            </div>
+
+            <div style="margin-top:0.75rem;">
+              <a id="brgy-detail-directions" class="btn btn-navy" href="https://www.google.com/maps/dir/?api=1&destination=16.02259,120.74343" target="_blank" rel="noopener noreferrer">Get Google Maps Directions ↗</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Global Search Modal (Ctrl+K) -->
@@ -445,5 +495,6 @@
   <script defer src="/assets/js/translations.js"></script>
   <script defer src="/assets/js/info-bar.js"></script>
   <script defer src="/assets/js/transparency-dashboard.js"></script>
+  <script defer src="/assets/js/barangay-explorer.js"></script>
 </body>
 </html>
