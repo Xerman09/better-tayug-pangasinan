@@ -1,0 +1,16 @@
+{
+  "name": "BetterTayug — Tayug, Pangasinan Civic Portal",
+  "short_name": "BetterTayug",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0032a0",
+  "theme_color": "#0032a0",
+  "description": "Verified civic portal for the Municipality of Tayug, Pangasinan (ZIP 2445).",
+  "icons": [
+    {
+      "src": "/assets/images/logo/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -850,6 +850,62 @@
     </section>
   </main>
 
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid-3" style="padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.12);">
+        <div>
+          <img src="/assets/images/logo/bettertayug-logo-dark.svg" alt="BetterTayug" width="210" height="48" />
+          <p style="margin:0.75rem 0 0;max-width:38ch;">
+            Independent, open-source civic portal built by volunteers for <strong>Tayugenians</strong>. All statistics, budgets, and hotlines are verified from primary public records.
+          </p>
+        </div>
+
+        <div>
+          <h3 style="color:#fff;margin:0 0 0.6rem;font-size:0.95rem;">Quick Portal Links</h3>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:0.35rem;">
+            <li><a href="#about">About Tayug &amp; Demographics</a></li>
+            <li><a href="#municipal-services-gateway">Citizen Services Gateway</a></li>
+            <li><a href="#transparency">Budget, DPWH &amp; COA Transparency</a></li>
+            <li><a href="#explore-by-barangay">21-Barangay Voronoi Explorer</a></li>
+            <li><a href="#gis-directory">Municipal GIS Directory</a></li>
+            <li><a href="#emergency-hotlines-directory">24/7 Emergency Hotlines</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 style="color:#fff;margin:0 0 0.6rem;font-size:0.95rem;">Primary Sources &amp; Community</h3>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:0.35rem;">
+            <li><a href="https://psa.gov.ph/" target="_blank" rel="noopener noreferrer">Philippine Statistics Authority (PSA) ↗</a></li>
+            <li><a href="https://www.comelec.gov.ph/" target="_blank" rel="noopener noreferrer">COMELEC 2025 Results ↗</a></li>
+            <li><a href="https://www.coa.gov.ph/" target="_blank" rel="noopener noreferrer">Commission on Audit (COA) ↗</a></li>
+            <li><a href="https://www.pangasinan.gov.ph/" target="_blank" rel="noopener noreferrer">Province of Pangasinan ↗</a></li>
+            <li><a href="/offline.html">Offline Emergency Hotlines Page</a></li>
+            <li><button id="open-vol-popup" type="button" style="background:none;border:0;padding:0;color:var(--bt-gold);font-weight:700;cursor:pointer;font-size:0.88rem;">Volunteer Notice for Tayugenians</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem;padding-top:1.25rem;font-size:0.8rem;color:#94a3b8;">
+        <span>© BetterTayug (<code>bettertayug.org</code>) · MIT Licensed Civic Initiative · Not an official LGU website</span>
+        <span>PSGC 0105543000 · Tayug, Pangasinan 2445</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Volunteer Info Popup Overlay -->
+  <div id="vol-popup-overlay" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="vol-popup-title" hidden>
+    <div class="modal-dialog" style="padding:1.5rem;">
+      <h3 id="vol-popup-title" style="margin:0 0 0.5rem;font-family:var(--bt-display);color:var(--bt-navy);">Built for Tayugenians, by Volunteers</h3>
+      <p style="margin:0 0 1rem;color:var(--bt-muted);font-size:0.92rem;">
+        BetterTayug is a ₱0 community-maintained civic portal for Tayugenians. Help us keep barangay profiles, ordinances, and emergency hotlines accurate by submitting primary-source updates to <a href="mailto:volunteer@bettertayug.org">volunteer@bettertayug.org</a>.
+      </p>
+      <div style="display:flex;gap:0.65rem;justify-content:flex-end;">
+        <button id="close-vol-popup" type="button" class="btn btn-navy">Close</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Global Search Modal (Ctrl+K) -->
   <div id="global-search-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="global-search-title" hidden>
     <div class="modal-dialog">
@@ -873,5 +929,7 @@
   <script defer src="/assets/js/weather-map.js"></script>
   <script defer src="/assets/js/news-feed.js"></script>
   <script defer src="/assets/js/feedback-form.js"></script>
+  <script defer src="/assets/js/human-check.js"></script>
+  <script defer src="/assets/js/accessibility-bar.js"></script>
 </body>
 </html>
