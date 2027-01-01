@@ -26,8 +26,13 @@
     const dirEl = document.getElementById('brgy-detail-directions');
     const selectEl = document.getElementById('brgy-quick-select');
 
+    const clsKey = brgy.classification === 'Urban' ? 'barangays.urban' : 'barangays.rural';
+    const clsText = window.betterTayugI18n
+      ? window.betterTayugI18n.t(clsKey, `${brgy.classification} Barangay`)
+      : `${brgy.classification} Barangay`;
+
     if (nameEl) nameEl.textContent = brgy.name;
-    if (metaEl) metaEl.textContent = `PSGC ${brgy.psgc} · ${brgy.classification} Barangay · ZIP 2445`;
+    if (metaEl) metaEl.textContent = `PSGC ${brgy.psgc} · ${clsText} · ZIP 2445`;
     if (pop24El) pop24El.textContent = formatNum(brgy.pop2024);
     if (pop20El) pop20El.textContent = formatNum(brgy.pop2020);
     if (votersEl) votersEl.textContent = formatNum(brgy.voters2025);
@@ -46,6 +51,11 @@
       lbl.classList.toggle('active', lbl.getAttribute('data-slug') === brgy.slug);
     });
   }
+
+  document.addEventListener('tayug:langchange', () => {
+    const current = barangays.find((b) => b.slug === activeSlug);
+    if (current) updateDetailPanel(current);
+  });
 
   window.selectTayugBarangay = function selectTayugBarangay(slug) {
     const found = barangays.find((b) => b.slug === slug);

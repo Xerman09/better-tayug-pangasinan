@@ -99,7 +99,9 @@
       btn.style.alignSelf = 'flex-start';
       btn.style.padding = '0.4rem 0.75rem';
       btn.style.fontSize = '0.82rem';
-      btn.textContent = 'Focus on Map';
+      btn.textContent = window.betterTayugI18n
+        ? window.betterTayugI18n.t('transparency.focusMap', 'Focus on Map')
+        : 'Focus on Map';
       btn.addEventListener('click', () => {
         initDpwhMap();
         if (dpwhMap && markers.length > 0) {
@@ -120,6 +122,7 @@
 
   function setup() {
     renderContractList();
+    document.addEventListener('tayug:langchange', renderContractList);
 
     const tabs = document.querySelectorAll('.transparency-tab-btn');
     const panels = document.querySelectorAll('.transparency-tab-panel');

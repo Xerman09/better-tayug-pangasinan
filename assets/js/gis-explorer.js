@@ -19,13 +19,36 @@
     'Barangay Halls': '#0284c7'
   };
 
+  function tr(key, fallback) {
+    return window.betterTayugI18n ? window.betterTayugI18n.t(key, fallback) : fallback;
+  }
+
+  function renderFilters() {
+    const filterBar = document.getElementById('gis-category-filters');
+    if (!filterBar) return;
+    const categories = ['All', 'Government', 'Emergency', 'Health', 'Landmarks', 'Schools', 'Barangay Halls'];
+    filterBar.textContent = '';
+    categories.forEach((cat) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'tab-btn' + (cat === activeCat ? ' active' : '');
+      btn.textContent = tr(`gis.cat.${cat}`, cat);
+      btn.addEventListener('click', () => {
+        activeCat = cat;
+        renderFilters();
+        render();
+      });
+      filterBar.appendChild(btn);
+    });
+  }
+
   function render() {
     const listEl = document.getElementById('gis-poi-list');
     const countEl = document.getElementById('gis-poi-count');
     if (!listEl) return;
 
     const filtered = activeCat === 'All' ? allPois : allPois.filter((p) => p.category === activeCat);
-    if (countEl) countEl.textContent = `${filtered.length} verified locations`;
+    if (countEl) countEl.textContent = `${filtered.length} ${tr('gis.countSuffix', 'verified locations')}`;
 
     listEl.textContent = '';
     if (markerLayer) markerLayer.clearLayers();
@@ -66,7 +89,7 @@
       const sub = document.createElement('span');
       sub.style.fontSize = '0.78rem';
       sub.style.color = 'var(--bt-muted)';
-      sub.textContent = `${poi.category} · ${poi.barangay}`;
+      sub.textContent = `${tr(`gis.cat.${poi.category}`, poi.category)} · ${poi.barangay}`;
 
       item.appendChild(title);
       item.appendChild(sub);
@@ -82,7 +105,6 @@
 
   async function setup() {
     const mapEl = document.getElementById('gis-leaflet-map');
-    const filterBar = document.getElementById('gis-category-filters');
     if (!mapEl) return;
 
     try {
@@ -100,24 +122,13 @@
         markerLayer = L.layerGroup().addTo(gisMap);
       }
 
-      if (filterBar) {
-        const categories = ['All', 'Government', 'Emergency', 'Health', 'Landmarks', 'Schools', 'Barangay Halls'];
-        filterBar.textContent = '';
-        categories.forEach((cat) => {
-          const btn = document.createElement('button');
-          btn.type = 'button';
-          btn.className = 'tab-btn' + (cat === activeCat ? ' active' : '');
-          btn.textContent = cat;
-          btn.addEventListener('click', () => {
-            activeCat = cat;
-            filterBar.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b === btn));
-            render();
-          });
-          filterBar.appendChild(btn);
-        });
-      }
-
+      renderFilters();
       render();
+
+      document.addEventListener('tayug:langchange', () => {
+        renderFilters();
+        render();
+      });
     } catch (_) {}
   }
 
